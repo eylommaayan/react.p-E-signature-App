@@ -1,17 +1,36 @@
-# React + Vite
+<img width="947" height="753" alt="image" src="https://github.com/user-attachments/assets/571975cd-62e6-4522-995c-9793e19dad6d" />
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+eSignature App — שימוש ב-useState ו־Controlled Inputs
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+אפליקציית React קטנה שמדגימה:
 
-## React Compiler
+שימוש ב־useState כדי לשמור ולרנדר שם ותאריך.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Controlled inputs — השדות מקבלים את הערך מה־state ומעדכנים אותו באירוע onChange.
 
-## Expanding the ESLint configuration
+קומפוננטת <Title> שמקבלת טקסט דרך children.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"# react.p-E-signature-App" 
+שימוש ב־useEffect לשינוי רקע העמוד (Side Effect).
+
+מה זה useState?
+
+useState הוא Hook שמאפשר לקומפוננטה לשמור מצב (state) בין רינדורים.
+תחביר בסיסי:
+
+const [value, setValue] = useState(initialValue);
+
+
+value — הערך הנוכחי.
+
+setValue(next) — פונקציה שמשנה את הערך וגורמת לרינדור מחדש.
+
+initialValue — ערך התחלתי (מופעל ברינדור הראשון).
+
+ביישום הזה:
+
+name מחזיק את שם החתימה.
+
+date מחזיק את התאריך.
+
+כל שדה קלט הוא Controlled Input: ה-value שלו מגיע מה־state, וכל שינוי מפעיל setState.
